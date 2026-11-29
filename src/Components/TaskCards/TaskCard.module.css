@@ -1,0 +1,30 @@
+
+.stat-card {
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stat-card h2 {
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.total {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.pending {
+    background: #fff7ed;
+    color: #ea580c;
+}
+
+.completed {
+    background: #f0fdf4;
+    color: #16a34a;
+}
