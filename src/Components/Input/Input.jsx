@@ -6,7 +6,6 @@ export default function Input(props) {
     const setInputs = () => {
         props.setTodo((perv)=> [...perv, {id:perv.length+1,task_title:task.title, description:task.description, status:"pending"}])
         setTask({title:"", description:""})
-
     }
     return (
         <div className={`${styles.modal}` /*${styles.hidden}*/}>

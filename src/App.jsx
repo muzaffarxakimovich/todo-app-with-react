@@ -6,14 +6,14 @@ import Input from './Components/Input/Input.jsx';
 
 
 function App() {
-    const [todos, setTodo] = useState([])
+  const [todos, setTodo] = useState(JSON.parse(window.localStorage.getItem("todos")) || [])
+  window.localStorage.setItem("todos",JSON.stringify([...todos]))
   
-
   return (
       <>
         <Header todos={todos}/>
         <Task tasks ={todos} setTodo={setTodo} />
-        <Input setTodo={setTodo}/>
+        <Input setTodo={setTodo} tasks ={todos}/>
       </>
   )
 }
