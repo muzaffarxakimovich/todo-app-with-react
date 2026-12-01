@@ -2,7 +2,7 @@ import Button from "../Button/Button"
 import TaskCard from "../TaskCards/TaskCard"
 import styles from "./Header.module.css"
 
-const Header = () =>{
+const Header = (props) =>{
     return <>
         <header className={styles.container}>
             <div className={styles.headerTop}>
@@ -13,9 +13,9 @@ const Header = () =>{
                 <Button type="logout">Logout</Button>
             </div>
             <div className={styles.stats}>
-                <TaskCard type="total"/>
-                <TaskCard type="pending"/>
-                <TaskCard type="completed"/>
+                <TaskCard type="total" todos={props.todos}/>
+                <TaskCard type="pending" todos={props.todos}/>
+                <TaskCard type="completed" todos={props.todos}/>
             </div>
         </header>
     </>
