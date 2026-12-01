@@ -4,6 +4,7 @@ import styles from "./Input.module.css";
 export default function Input(props) {
     const [task, setTask] = useState({ title: "", description: "" })
     const setInputs = () => {
+        if(task.title.trim() == "" || task.description.trim() == "") return
         props.setTodo((perv)=> [...perv, {id:perv.length+1,task_title:task.title, description:task.description, status:"pending"}])
         setTask({title:"", description:""})
     }
